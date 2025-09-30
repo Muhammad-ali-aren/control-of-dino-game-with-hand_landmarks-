@@ -21,14 +21,13 @@ You need to have Python 3.x installed. The project relies on the following Pytho
 * mediapipe
 
 * opencv-python (for webcam capture)
-Here is the README in Markdown format for your Hand Gesture Detector project, ready for you to copy and paste into your README.md file.
 
 Install the required libraries:
 Bash
 
     pip install mediapipe opencv-python
 
-Usage
+Usage:
 Bash
 
     python model.py
