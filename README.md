@@ -29,11 +29,9 @@ Bash
     pip install mediapipe opencv-python
 
 Usage
+Bash
 
-    Run the main script:
-    Bash
-
-python model.py
+    python model.py
 
 A window will open displaying your webcam feed.
 
